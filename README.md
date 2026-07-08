@@ -1,96 +1,82 @@
-# Enterprise Sales Executive - Personal Website
+# Marcus Hale — Opportunistic Investor Website
 
-A professional, modern personal website designed for enterprise sales executives to showcase their experience, achievements, and expertise.
+A bold, editorial personal website for a young, opportunistic investor in
+**commercial real estate** and **small business acquisitions** — a
+Sam Zell / early-Trump style contrarian dealmaker who buys distressed assets,
+value-add projects, and owner-operator businesses.
 
-## Features
+> The name **Marcus Hale** and **Hale Capital Partners** are placeholders.
+> Swap in your own name, firm, numbers, deals, and contact details.
 
-- **Responsive Design**: Fully responsive layout that works seamlessly on desktop, tablet, and mobile devices
-- **Modern UI/UX**: Clean, professional design with smooth animations and transitions
-- **Interactive Elements**: Smooth scrolling, animated sections, and dynamic navigation
-- **Performance Optimized**: Fast loading times with efficient CSS and JavaScript
+## Design
+
+- **Dark, luxe aesthetic** — deep charcoal palette with gold accents to signal
+  capital, gravitas, and exclusivity.
+- **Editorial typography** — Playfair Display (serif) for headlines, Inter for body.
+- **Motion** — animated count-up statistics, scroll-reveal sections, sticky
+  glass navbar, and hover micro-interactions.
+- **Fully responsive** — mobile drawer navigation and adaptive grids.
+- **No frameworks** — hand-written HTML, CSS, and vanilla JavaScript.
 
 ## Sections
 
-1. **Hero Section**: Eye-catching introduction with key statistics and metrics
-2. **About**: Personal introduction and core competencies
-3. **Professional Experience**: Timeline view of career progression
-4. **Achievements**: Highlight reel of major accomplishments
-5. **Services**: Overview of expertise and how you can help
-6. **Contact**: Contact information and inquiry form
+1. **Hero** — positioning statement + headline metrics (transaction volume,
+   doors owned, businesses acquired, average IRR).
+2. **The Thesis** — the contrarian, opportunistic investment philosophy.
+3. **What I Buy** — three verticals: opportunistic CRE, small business
+   acquisitions, and special situations.
+4. **Track Record** — a career timeline from first duplex to platform founder.
+5. **Selected Deals** — a scoreboard of representative closed transactions.
+6. **Operating Principles** — how the investor thinks about risk.
+7. **Contact** — a "Bring Me a Deal" inquiry form.
 
-## Technologies Used
-
-- HTML5
-- CSS3 (with CSS Grid and Flexbox)
-- Vanilla JavaScript (no frameworks required)
-- Google Fonts (Inter font family)
-
-## Customization
-
-To personalize this website for your own use:
-
-1. **Update Personal Information**:
-   - Edit `index.html` to replace placeholder content with your own details
-   - Update name, title, experience, achievements, and contact information
-
-2. **Modify Colors**:
-   - Open `styles.css` and adjust the CSS variables in the `:root` section
-   - Change `--primary-color`, `--secondary-color`, etc. to match your brand
-
-3. **Add Your Photo**:
-   - Add a professional headshot to the About section
-   - Update the hero section background if desired
-
-4. **Connect Contact Form**:
-   - Integrate the contact form with a backend service (e.g., Formspree, EmailJS, or your own server)
-   - Update the form handler in `script.js`
-
-## Deployment
-
-This is a static website that can be deployed to any web hosting service:
-
-- **GitHub Pages**: Push to GitHub and enable Pages in repository settings
-- **Netlify**: Drag and drop the files or connect your repository
-- **Vercel**: Import your repository for automatic deployments
-- **Traditional Hosting**: Upload files via FTP to any web server
-
-## File Structure
+## Files
 
 ```
-.
-├── index.html          # Main HTML file
-├── styles.css          # Stylesheet with all styling
-├── script.js           # JavaScript for interactivity
-└── README.md           # This file
+index.html     # Main site (links styles.css + script.js)
+styles.css     # All styling and responsive rules
+script.js      # Nav, scroll reveal, count-up stats, form handling
+preview.html   # Self-contained single-file build (CSS + JS inlined)
+README.md      # This file
 ```
 
-## Browser Support
+## Customize
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+1. **Identity** — replace `Marcus Hale` / `Hale Capital Partners` throughout
+   `index.html`.
+2. **Numbers & deals** — edit the hero stats (`data-count` drives the count-up
+   animation), the timeline, and the deal cards.
+3. **Contact** — update email, phone, location, and social links.
+4. **Palette** — adjust the CSS variables in `:root` (e.g. `--gold`, `--bg`).
+5. **Regenerate the preview** — after editing, rebuild the single-file version:
 
-## Performance
+   ```bash
+   python3 - <<'PY'
+   html = open('index.html').read()
+   css = open('styles.css').read()
+   js = open('script.js').read()
+   html = html.replace('    <link rel="stylesheet" href="styles.css">\n',
+                       '    <style>\n' + css + '\n    </style>\n')
+   html = html.replace('    <script src="script.js"></script>',
+                       '    <script>\n' + js + '\n    </script>')
+   open('preview.html','w').write(html)
+   PY
+   ```
 
-- Lightweight: No heavy frameworks or libraries
-- Fast load times: Optimized CSS and JavaScript
-- Smooth animations: Hardware-accelerated CSS transitions
-- SEO-friendly: Semantic HTML structure
+## Run
 
-## License
+Open `index.html` (or `preview.html`) directly in a browser, or serve locally:
 
-Feel free to use this template for your personal website. Customize it to match your brand and personality.
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
 
-## Getting Started
+## Deploy
 
-1. Clone or download this repository
-2. Open `index.html` in your browser to preview
-3. Edit the content in `index.html` to personalize
-4. Adjust colors and styling in `styles.css` as needed
-5. Deploy to your preferred hosting platform
+Static site — deploy anywhere: GitHub Pages, Netlify, Vercel, or any web host.
 
 ---
 
-Built for enterprise sales professionals who want to make a strong digital impression.
+**Disclaimer:** Placeholder financials and deals are illustrative only. Nothing
+on the site constitutes an offer to sell or a solicitation to buy any security.

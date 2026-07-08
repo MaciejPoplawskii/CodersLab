@@ -3,706 +3,1007 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enterprise Sales Executive - Driving Revenue Growth & Strategic Partnerships">
-    <title>Enterprise Sales Executive | Professional Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Marcus Hale — opportunistic investor in commercial real estate and small business acquisitions. Contrarian capital for distressed assets, value-add projects, and owner-operator buyouts.">
+    <title>Marcus Hale | Opportunistic Real Estate &amp; Acquisitions</title>
     <style>
-        /* Reset and Base Styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary-color: #2563eb;
-            --secondary-color: #1e40af;
-            --accent-color: #3b82f6;
-            --text-primary: #1f2937;
-            --text-secondary: #6b7280;
-            --text-light: #ffffff;
-            --bg-light: #f9fafb;
-            --bg-white: #ffffff;
-            --border-color: #e5e7eb;
-            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: var(--text-primary);
-            background-color: var(--bg-white);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Typography */
-        h1, h2, h3, h4, h5, h6 {
-            line-height: 1.2;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-
-        h1 { font-size: 3.5rem; }
-        h2 { font-size: 2.5rem; }
-        h3 { font-size: 1.75rem; }
-        h4 { font-size: 1.25rem; }
-
-        .lead {
-            font-size: 1.25rem;
-            font-weight: 400;
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-        }
-
-        /* Buttons */
-        .btn {
-            display: inline-block;
-            padding: 14px 32px;
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 8px;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            border: none;
-        }
-
-        .btn-primary {
-            background-color: var(--primary-color);
-            color: var(--text-light);
-            box-shadow: var(--shadow-md);
-        }
-
-        .btn-primary:hover {
-            background-color: var(--secondary-color);
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        /* Navigation */
-        .navbar {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background-color: var(--bg-white);
-            box-shadow: var(--shadow-sm);
-            z-index: 1000;
-            transition: all 0.3s ease;
-        }
-
-        .navbar.scrolled {
-            box-shadow: var(--shadow-md);
-        }
-
-        .navbar .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 20px;
-        }
-
-        .nav-brand {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--primary-color);
-        }
-
-        .nav-menu {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
-
-        .nav-link {
-            color: var(--text-primary);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-            position: relative;
-        }
-
-        .nav-link:hover {
-            color: var(--primary-color);
-        }
-
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: var(--primary-color);
-            transition: width 0.3s ease;
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 4px;
-            cursor: pointer;
-        }
-
-        .hamburger span {
-            width: 25px;
-            height: 3px;
-            background-color: var(--text-primary);
-            transition: all 0.3s ease;
-        }
-
-        /* Hero Section */
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            margin-top: 72px;
-            overflow: hidden;
-        }
-
-        .hero-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: rgba(0, 0, 0, 0.3);
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            text-align: center;
-            color: var(--text-light);
-        }
-
-        .hero-title {
-            font-size: 4rem;
-            margin-bottom: 1rem;
-            animation: fadeInUp 0.8s ease;
-        }
-
-        .hero-subtitle {
-            font-size: 1.5rem;
-            margin-bottom: 3rem;
-            opacity: 0.95;
-            animation: fadeInUp 0.8s ease 0.2s backwards;
-        }
-
-        .hero-stats {
-            display: flex;
-            justify-content: center;
-            gap: 4rem;
-            margin-bottom: 3rem;
-            animation: fadeInUp 0.8s ease 0.4s backwards;
-        }
-
-        .stat {
-            text-align: center;
-        }
-
-        .stat h3 {
-            font-size: 3rem;
-            color: var(--text-light);
-            margin-bottom: 0.5rem;
-        }
-
-        .stat p {
-            font-size: 1rem;
-            opacity: 0.9;
-        }
-
-        /* About Section */
-        .about {
-            padding: 6rem 0;
-            background-color: var(--bg-white);
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 3rem;
-            position: relative;
-            padding-bottom: 1rem;
-        }
-
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background-color: var(--primary-color);
-            border-radius: 2px;
-        }
-
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: start;
-        }
-
-        .about-text p {
-            margin-bottom: 1.5rem;
-            color: var(--text-secondary);
-        }
-
-        .about-skills h3 {
-            margin-bottom: 2rem;
-            color: var(--text-primary);
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
-        }
-
-        .skill-item {
-            padding: 1.5rem;
-            background-color: var(--bg-light);
-            border-radius: 8px;
-            transition: all 0.3s ease;
-        }
-
-        .skill-item:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-md);
-        }
-
-        .skill-item h4 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-            font-size: 1.1rem;
-        }
-
-        .skill-item p {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-        }
-
-        /* Experience Section */
-        .experience {
-            padding: 6rem 0;
-            background-color: var(--bg-light);
-        }
-
-        .timeline {
-            max-width: 900px;
-            margin: 0 auto;
-            position: relative;
-            padding-left: 50px;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 20px;
-            top: 0;
-            bottom: 0;
-            width: 3px;
-            background-color: var(--primary-color);
-        }
-
-        .timeline-item {
-            position: relative;
-            margin-bottom: 3rem;
-        }
-
-        .timeline-marker {
-            position: absolute;
-            left: -37px;
-            top: 0;
-            width: 16px;
-            height: 16px;
-            border-radius: 50%;
-            background-color: var(--primary-color);
-            border: 4px solid var(--bg-light);
-            box-shadow: 0 0 0 4px var(--primary-color);
-        }
-
-        .timeline-content {
-            background-color: var(--bg-white);
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: var(--shadow-md);
-        }
-
-        .timeline-content h3 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-company {
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 0.25rem;
-        }
-
-        .timeline-date {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-        }
-
-        .timeline-content ul {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .timeline-content li {
-            padding-left: 1.5rem;
-            margin-bottom: 0.75rem;
-            color: var(--text-secondary);
-            position: relative;
-        }
-
-        .timeline-content li::before {
-            content: '▹';
-            position: absolute;
-            left: 0;
-            color: var(--primary-color);
-            font-weight: bold;
-        }
-
-        /* Achievements Section */
-        .achievements {
-            padding: 6rem 0;
-            background-color: var(--bg-white);
-        }
-
-        .achievements-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-        }
-
-        .achievement-card {
-            text-align: center;
-            padding: 2.5rem 1.5rem;
-            background-color: var(--bg-light);
-            border-radius: 12px;
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-        }
-
-        .achievement-card:hover {
-            transform: translateY(-10px);
-            box-shadow: var(--shadow-xl);
-            border-color: var(--primary-color);
-        }
-
-        .achievement-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-
-        .achievement-card h3 {
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-        }
-
-        .achievement-card p {
-            color: var(--text-secondary);
-        }
-
-        /* Services Section */
-        .services {
-            padding: 6rem 0;
-            background-color: var(--bg-light);
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-        }
-
-        .service-card {
-            padding: 2.5rem;
-            background-color: var(--bg-white);
-            border-radius: 12px;
-            box-shadow: var(--shadow-sm);
-            transition: all 0.3s ease;
-            border-left: 4px solid var(--primary-color);
-        }
-
-        .service-card:hover {
-            box-shadow: var(--shadow-lg);
-            transform: translateX(5px);
-        }
-
-        .service-card h3 {
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-        }
-
-        .service-card p {
-            color: var(--text-secondary);
-        }
-
-        /* Contact Section */
-        .contact {
-            padding: 6rem 0;
-            background-color: var(--bg-white);
-        }
-
-        .contact-intro {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 3rem;
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-        }
-
-        .contact-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .contact-item h3 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-            font-size: 1.2rem;
-        }
-
-        .contact-item p {
-            color: var(--text-secondary);
-        }
-
-        .contact-item a {
-            color: var(--primary-color);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .contact-item a:hover {
-            color: var(--secondary-color);
-            text-decoration: underline;
-        }
-
-        .contact-form {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .form-group input,
-        .form-group textarea {
-            padding: 1rem;
-            border: 2px solid var(--border-color);
-            border-radius: 8px;
-            font-size: 1rem;
-            font-family: inherit;
-            transition: border-color 0.3s ease;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--primary-color);
-        }
-
-        .form-group textarea {
-            resize: vertical;
-            min-height: 150px;
-        }
-
-        /* Footer */
-        .footer {
-            padding: 2rem 0;
-            background-color: var(--text-primary);
-            color: var(--text-light);
-            text-align: center;
-        }
-
-        .footer .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1.5rem;
-        }
-
-        .social-links a {
-            color: var(--text-light);
-            text-decoration: none;
-            transition: opacity 0.3s ease;
-        }
-
-        .social-links a:hover {
-            opacity: 0.7;
-        }
-
-        /* Animations */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Responsive Design */
-        @media (max-width: 968px) {
-            .nav-menu {
-                position: fixed;
-                left: -100%;
-                top: 72px;
-                flex-direction: column;
-                background-color: var(--bg-white);
-                width: 100%;
-                text-align: center;
-                transition: 0.3s;
-                box-shadow: var(--shadow-md);
-                padding: 2rem 0;
-            }
-
-            .nav-menu.active {
-                left: 0;
-            }
-
-            .hamburger {
-                display: flex;
-            }
-
-            .hamburger.active span:nth-child(1) {
-                transform: rotate(45deg) translate(5px, 5px);
-            }
-
-            .hamburger.active span:nth-child(2) {
-                opacity: 0;
-            }
-
-            .hamburger.active span:nth-child(3) {
-                transform: rotate(-45deg) translate(7px, -6px);
-            }
-
-            h1 { font-size: 2.5rem; }
-            h2 { font-size: 2rem; }
-
-            .hero-title {
-                font-size: 2.5rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.2rem;
-            }
-
-            .hero-stats {
-                flex-direction: column;
-                gap: 2rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
-            .skills-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .achievements-grid,
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .contact-content {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
-            .footer .container {
-                flex-direction: column;
-                gap: 1rem;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 0 15px;
-            }
-
-            .hero-title {
-                font-size: 2rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1rem;
-            }
-
-            .stat h3 {
-                font-size: 2rem;
-            }
-
-            .timeline {
-                padding-left: 30px;
-            }
-
-            .timeline::before {
-                left: 10px;
-            }
-
-            .timeline-marker {
-                left: -27px;
-            }
-        }
+/* ============================================
+   Marcus Hale — Opportunistic Investor
+   Dark, editorial, dealmaker aesthetic
+   ============================================ */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0a0d12;
+    --bg-elevated: #11151c;
+    --bg-card: #141922;
+    --bg-card-hover: #1a2029;
+    --ink: #f4f1ea;
+    --ink-soft: #b9b6ae;
+    --ink-mute: #7d7a72;
+    --line: #232a34;
+    --gold: #c9a227;
+    --gold-bright: #e3bf3f;
+    --gold-soft: rgba(201, 162, 39, 0.12);
+    --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+    --radius: 4px;
+    --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--serif);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+}
+
+a {
+    color: var(--gold-bright);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+a:hover { color: var(--gold); }
+
+::selection {
+    background: var(--gold);
+    color: #0a0d12;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 15px 34px;
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: var(--radius);
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.28s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #0a0d12;
+    border-color: var(--gold);
+}
+
+.btn-primary:hover {
+    background: var(--gold-bright);
+    color: #0a0d12;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px -10px rgba(201, 162, 39, 0.55);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.btn-ghost:hover {
+    border-color: var(--gold);
+    color: var(--gold-bright);
+}
+
+.btn-block { width: 100%; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 13, 18, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(10, 13, 18, 0.92);
+    border-bottom-color: var(--line);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 32px;
+}
+
+.nav-brand {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+}
+
+.brand-dot { color: var(--gold); }
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 2.4rem;
+}
+
+.nav-link {
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    position: relative;
+}
+
+.nav-link:not(.nav-link-cta)::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover { color: var(--ink); }
+.nav-link:not(.nav-link-cta):hover::after { width: 100%; }
+
+.nav-link-cta {
+    padding: 9px 20px;
+    border: 1px solid var(--gold);
+    border-radius: var(--radius);
+    color: var(--gold-bright);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.74rem;
+    letter-spacing: 0.08em;
+}
+
+.nav-link-cta:hover {
+    background: var(--gold);
+    color: #0a0d12;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.hamburger span {
+    width: 26px;
+    height: 2px;
+    background: var(--ink);
+    transition: all 0.3s ease;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 78% 18%, rgba(201, 162, 39, 0.16), transparent 42%),
+        radial-gradient(circle at 12% 88%, rgba(201, 162, 39, 0.08), transparent 45%),
+        linear-gradient(180deg, #0c1017 0%, #0a0d12 60%, #080a0e 100%);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 75%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 120px;
+    padding-bottom: 80px;
+    max-width: 940px;
+}
+
+.hero-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.6rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.1s forwards;
+}
+
+.hero-title {
+    font-size: clamp(2.6rem, 6.5vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.6rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.24s forwards;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    color: var(--ink-soft);
+    max-width: 640px;
+    font-weight: 300;
+    margin-bottom: 2.6rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.38s forwards;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 4.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.52s forwards;
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.66s forwards;
+}
+
+.stat {
+    background: var(--bg-elevated);
+    padding: 1.8rem 1.4rem;
+}
+
+.stat h3 {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+    font-weight: 700;
+    color: var(--gold-bright);
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.01em;
+}
+
+.stat p {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-mute);
+    font-weight: 500;
+}
+
+.scroll-cue {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: var(--ink-mute);
+    font-size: 1.4rem;
+    animation: bob 2s ease-in-out infinite;
+}
+
+/* ---------- Section scaffolding ---------- */
+section { position: relative; }
+
+.thesis, .verticals, .track-record,
+.deals, .principles, .contact {
+    padding: 7rem 0;
+}
+
+.verticals, .deals { background: var(--bg-elevated); }
+.principles { background: var(--bg-elevated); }
+
+.section-head {
+    max-width: 760px;
+    margin-bottom: 3.6rem;
+}
+
+.section-kicker {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.1rem;
+}
+
+.section-title {
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    font-weight: 700;
+}
+
+.section-sub {
+    margin-top: 1.2rem;
+    color: var(--ink-soft);
+    font-size: 1.08rem;
+    font-weight: 300;
+}
+
+.lead {
+    font-size: 1.35rem;
+    line-height: 1.5;
+    color: var(--ink);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Thesis ---------- */
+.thesis-content {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 4.5rem;
+    align-items: start;
+}
+
+.thesis-lead p:not(.lead) {
+    color: var(--ink-soft);
+    margin-bottom: 1.3rem;
+    font-weight: 300;
+    font-size: 1.02rem;
+}
+
+.thesis-pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.pillar {
+    display: flex;
+    gap: 1.2rem;
+    padding: 1.6rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.pillar:hover {
+    border-color: var(--gold);
+    transform: translateX(4px);
+}
+
+.pillar-num {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    font-family: var(--serif);
+    font-weight: 700;
+    color: var(--gold-bright);
+    background: var(--gold-soft);
+    border: 1px solid rgba(201, 162, 39, 0.35);
+    border-radius: 50%;
+}
+
+.pillar h4 {
+    font-family: var(--sans);
+    font-size: 1.02rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.pillar p {
+    font-size: 0.92rem;
+    color: var(--ink-mute);
+    font-weight: 300;
+}
+
+/* ---------- Verticals ---------- */
+.verticals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+}
+
+.vertical-card {
+    position: relative;
+    padding: 2.6rem 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.vertical-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    background: var(--bg-card-hover);
+}
+
+.vertical-featured {
+    border-color: rgba(201, 162, 39, 0.4);
+    background: linear-gradient(180deg, rgba(201, 162, 39, 0.06), var(--bg-card));
+}
+
+.vertical-tag {
+    position: absolute;
+    top: 1.4rem;
+    right: 1.4rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #0a0d12;
+    background: var(--gold);
+    padding: 4px 10px;
+    border-radius: 100px;
+}
+
+.vertical-icon {
+    font-size: 1.9rem;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    line-height: 1;
+}
+
+.vertical-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.9rem;
+}
+
+.vertical-card > p {
+    color: var(--ink-soft);
+    font-weight: 300;
+    font-size: 0.96rem;
+    margin-bottom: 1.4rem;
+}
+
+.vertical-list {
+    list-style: none;
+    border-top: 1px solid var(--line);
+    padding-top: 1.2rem;
+}
+
+.vertical-list li {
+    position: relative;
+    padding-left: 1.4rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+.vertical-list li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+}
+
+/* ---------- Track record / timeline ---------- */
+.timeline {
+    max-width: 820px;
+    margin: 0 auto;
+    position: relative;
+    padding-left: 42px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 6px;
+    bottom: 6px;
+    width: 1px;
+    background: linear-gradient(180deg, var(--gold), var(--line));
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2.4rem;
+}
+
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-marker {
+    position: absolute;
+    left: -42px;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 0 4px var(--bg);
+}
+
+.timeline-content {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.8rem 2rem;
+    transition: border-color 0.3s ease;
+}
+
+.timeline-content:hover { border-color: var(--gold); }
+
+.timeline-date {
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-content h3 {
+    font-family: var(--sans);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.timeline-company {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.timeline-content ul {
+    list-style: none;
+}
+
+.timeline-content li {
+    position: relative;
+    padding-left: 1.4rem;
+    margin-bottom: 0.55rem;
+    color: var(--ink-mute);
+    font-size: 0.95rem;
+    font-weight: 300;
+}
+
+.timeline-content li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+}
+
+/* ---------- Deals ---------- */
+.deals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+}
+
+.deal-card {
+    padding: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.deal-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.deal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.1rem;
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.deal-type {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    font-weight: 600;
+}
+
+.deal-return {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gold-bright);
+}
+
+.deal-card h3 {
+    font-family: var(--sans);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+}
+
+.deal-card > p {
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    font-weight: 300;
+    flex-grow: 1;
+    margin-bottom: 1.3rem;
+}
+
+.deal-meta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.deal-meta span {
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-mute);
+    background: var(--bg-elevated);
+    border: 1px solid var(--line);
+    padding: 5px 11px;
+    border-radius: 100px;
+}
+
+/* ---------- Principles ---------- */
+.pull-quote {
+    font-family: var(--serif);
+    font-size: clamp(1.5rem, 3.4vw, 2.4rem);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.35;
+    color: var(--ink);
+    max-width: 900px;
+    margin: 0 auto 4rem;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.pull-quote::first-letter { color: var(--gold); }
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+}
+
+.principle {
+    padding: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    border-left: 2px solid var(--gold);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.principle:hover {
+    transform: translateY(-4px);
+    background: var(--bg-card-hover);
+}
+
+.principle-icon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.principle h4 {
+    font-family: var(--sans);
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.principle p {
+    color: var(--ink-mute);
+    font-size: 0.92rem;
+    font-weight: 300;
+}
+
+/* ---------- Contact ---------- */
+.contact-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 4rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.contact-item {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1.2rem;
+}
+
+.contact-item:last-child { border-bottom: none; }
+
+.contact-label {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.contact-item p {
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+}
+
+.contact-form {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 2.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.3rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.76rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.85rem 1rem;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.25s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: var(--ink-mute); }
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.form-group textarea { resize: vertical; min-height: 120px; }
+
+.form-group select { cursor: pointer; }
+.form-group select option { background: var(--bg-elevated); color: var(--ink); }
+
+.form-note {
+    font-size: 0.8rem;
+    color: var(--ink-mute);
+    text-align: center;
+}
+
+.form-success {
+    background: var(--gold-soft);
+    border: 1px solid var(--gold);
+    color: var(--gold-bright);
+    padding: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    padding: 3.5rem 0 2rem;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.footer-brand p {
+    color: var(--ink-mute);
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.footer-links a:hover { color: var(--gold-bright); }
+
+.footer-bottom {
+    padding-top: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.footer-bottom p {
+    color: var(--ink-mute);
+    font-size: 0.8rem;
+}
+
+.footer-disclaimer {
+    font-size: 0.74rem !important;
+    color: #55534d !important;
+    max-width: 820px;
+    line-height: 1.5;
+}
+
+/* ---------- Reveal animation ---------- */
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(26px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bob {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: min(78%, 320px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 1.8rem;
+        padding: 3rem 2.5rem;
+        background: var(--bg-elevated);
+        border-left: 1px solid var(--line);
+        transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .nav-menu.active { right: 0; }
+    .hamburger { display: flex; z-index: 1100; }
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .thesis-content { grid-template-columns: 1fr; gap: 3rem; }
+    .contact-content { grid-template-columns: 1fr; gap: 2.5rem; }
+    .verticals-grid,
+    .deals-grid,
+    .principles-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+    .container { padding: 0 20px; }
+    .navbar .container { padding: 16px 20px; }
+    .thesis, .verticals, .track-record,
+    .deals, .principles, .contact { padding: 4.5rem 0; }
+    .verticals-grid,
+    .deals-grid,
+    .principles-grid { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn { width: 100%; }
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
-            <div class="nav-brand">Sales Executive</div>
+            <a href="#home" class="nav-brand">MARCUS&nbsp;HALE<span class="brand-dot">.</span></a>
             <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#achievements" class="nav-link">Achievements</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#thesis" class="nav-link">Thesis</a></li>
+                <li><a href="#verticals" class="nav-link">What I Buy</a></li>
+                <li><a href="#track-record" class="nav-link">Track Record</a></li>
+                <li><a href="#deals" class="nav-link">Deals</a></li>
+                <li><a href="#principles" class="nav-link">Principles</a></li>
+                <li><a href="#contact" class="nav-link nav-link-cta">Bring Me a Deal</a></li>
             </ul>
-            <div class="hamburger">
+            <div class="hamburger" aria-label="Menu" role="button" tabindex="0">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -712,64 +1013,71 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <div class="hero-bg"></div>
         <div class="hero-overlay"></div>
         <div class="container hero-content">
-            <h1 class="hero-title">Enterprise Sales Executive</h1>
-            <p class="hero-subtitle">Transforming Complex B2B Relationships into Revenue-Generating Partnerships</p>
+            <p class="hero-eyebrow">Opportunistic Investor · Commercial Real Estate · SMB Acquisitions</p>
+            <h1 class="hero-title">I buy what everyone<br>else is running from.</h1>
+            <p class="hero-subtitle">Contrarian capital for distressed real estate, value-add commercial projects, and owner-operated businesses. When the market panics, I underwrite.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Bring Me a Deal</a>
+                <a href="#thesis" class="btn btn-ghost">Read the Thesis</a>
+            </div>
             <div class="hero-stats">
                 <div class="stat">
-                    <h3>$50M+</h3>
-                    <p>Revenue Generated</p>
+                    <h3 data-count="185" data-prefix="$" data-suffix="M">$185M</h3>
+                    <p>Transaction Volume</p>
                 </div>
                 <div class="stat">
-                    <h3>150+</h3>
-                    <p>Enterprise Deals Closed</p>
+                    <h3 data-count="1400" data-suffix="+">1,400+</h3>
+                    <p>Doors &amp; Keys Owned</p>
                 </div>
                 <div class="stat">
-                    <h3>95%</h3>
-                    <p>Client Retention Rate</p>
+                    <h3 data-count="11" data-suffix="">11</h3>
+                    <p>Businesses Acquired</p>
+                </div>
+                <div class="stat">
+                    <h3 data-count="27" data-suffix="%">27%</h3>
+                    <p>Avg. Net IRR</p>
                 </div>
             </div>
-            <a href="#contact" class="btn btn-primary">Let's Connect</a>
         </div>
+        <a href="#thesis" class="scroll-cue" aria-label="Scroll down">↓</a>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
+    <!-- Thesis Section -->
+    <section id="thesis" class="thesis">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="lead">Results-driven Enterprise Sales Executive with a proven track record of exceeding targets and building lasting client relationships in competitive B2B environments.</p>
-                    <p>With over a decade of experience in enterprise sales, I specialize in navigating complex sales cycles, building C-level relationships, and driving revenue growth through strategic account management. My approach combines deep industry knowledge with consultative selling techniques to deliver solutions that create measurable business value.</p>
-                    <p>I thrive in environments where strategic thinking meets execution excellence, consistently delivering results that exceed expectations while fostering long-term partnerships built on trust and mutual success.</p>
+            <div class="section-head">
+                <span class="section-kicker">01 — The Thesis</span>
+                <h2 class="section-title">Value is created at the point of maximum discomfort.</h2>
+            </div>
+            <div class="thesis-content">
+                <div class="thesis-lead">
+                    <p class="lead">I'm an opportunistic investor operating at the intersection of commercial real estate and small business acquisition — buying mispriced, misunderstood, and mismanaged assets, then fixing what's broken.</p>
+                    <p>Most capital chases stabilized deals with skinny returns and a spreadsheet full of optimism. I do the opposite. I go where the debt is coming due, where the operator is tired, where the seller needs certainty more than the last dollar. That's where asymmetric returns live — not in the auction, but in the phone call nobody else picked up.</p>
+                    <p>My edge isn't leverage. It's speed, structure, and the willingness to own the hard part: leasing the vacant floors, turning the failing store, refinancing the busted cap stack. I buy the problem, and I sell the solution.</p>
                 </div>
-                <div class="about-skills">
-                    <h3>Core Competencies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <h4>Strategic Account Management</h4>
-                            <p>Building and nurturing enterprise-level relationships</p>
+                <div class="thesis-pillars">
+                    <div class="pillar">
+                        <span class="pillar-num">A</span>
+                        <div>
+                            <h4>Buy Distress, Not Hype</h4>
+                            <p>Basis is everything. I underwrite to a price that survives the next downturn — because there's always a next downturn.</p>
                         </div>
-                        <div class="skill-item">
-                            <h4>Solution Selling</h4>
-                            <p>Consultative approach to complex B2B sales</p>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">B</span>
+                        <div>
+                            <h4>Control the Downside First</h4>
+                            <p>Structure the deal so the worst case is a base hit. The upside takes care of itself when the entry is right.</p>
                         </div>
-                        <div class="skill-item">
-                            <h4>Revenue Growth</h4>
-                            <p>Consistent track record of exceeding quotas</p>
-                        </div>
-                        <div class="skill-item">
-                            <h4>Negotiation & Closing</h4>
-                            <p>Expert in structuring win-win agreements</p>
-                        </div>
-                        <div class="skill-item">
-                            <h4>Team Leadership</h4>
-                            <p>Mentoring and developing sales professionals</p>
-                        </div>
-                        <div class="skill-item">
-                            <h4>Market Analysis</h4>
-                            <p>Identifying opportunities in competitive landscapes</p>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">C</span>
+                        <div>
+                            <h4>Operate, Don't Speculate</h4>
+                            <p>I don't bet on the market rising. I create value by running the asset better than the last owner did.</p>
                         </div>
                     </div>
                 </div>
@@ -777,50 +1085,108 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <!-- Verticals Section -->
+    <section id="verticals" class="verticals">
         <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
+            <div class="section-head">
+                <span class="section-kicker">02 — What I Buy</span>
+                <h2 class="section-title">Three ways I put capital to work.</h2>
+            </div>
+            <div class="verticals-grid">
+                <div class="vertical-card">
+                    <div class="vertical-icon">◱</div>
+                    <h3>Opportunistic Commercial Real Estate</h3>
+                    <p>Value-add and distressed office, retail, industrial, and mixed-use. Broken cap stacks, note purchases, vacant repositioning, and adaptive reuse. I buy below replacement cost and lease into the recovery.</p>
+                    <ul class="vertical-list">
+                        <li>Distressed &amp; note acquisitions</li>
+                        <li>Value-add repositioning</li>
+                        <li>Adaptive reuse &amp; conversions</li>
+                        <li>Ground-up in supply-starved markets</li>
+                    </ul>
+                </div>
+                <div class="vertical-card vertical-featured">
+                    <span class="vertical-tag">Core Focus</span>
+                    <div class="vertical-icon">⬡</div>
+                    <h3>Small Business Acquisitions</h3>
+                    <p>I acquire durable, cash-flowing small businesses from retiring owners — the boring, essential companies that print money and never make headlines. Then I professionalize, systematize, and hold.</p>
+                    <ul class="vertical-list">
+                        <li>Owner-operator buyouts &amp; succession</li>
+                        <li>Home services, industrial, B2B</li>
+                        <li>Roll-ups &amp; bolt-on acquisitions</li>
+                        <li>Long-term hold, not flip-and-run</li>
+                    </ul>
+                </div>
+                <div class="vertical-card">
+                    <div class="vertical-icon">◆</div>
+                    <h3>Special Situations</h3>
+                    <p>Where real estate and operating businesses collide: sale-leasebacks, real-estate-heavy operating companies, bankruptcies, partnership disputes, and any situation where speed and creativity beat a big balance sheet.</p>
+                    <ul class="vertical-list">
+                        <li>Sale-leasebacks &amp; OpCo/PropCo</li>
+                        <li>Bankruptcy &amp; 363 sales</li>
+                        <li>Recapitalizations &amp; rescue capital</li>
+                        <li>Complex, off-market situations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Track Record Section -->
+    <section id="track-record" class="track-record">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">03 — Track Record</span>
+                <h2 class="section-title">How I got here.</h2>
+            </div>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3>Senior Enterprise Sales Executive</h3>
-                        <p class="timeline-company">Fortune 500 Technology Company</p>
-                        <p class="timeline-date">2020 - Present</p>
+                        <p class="timeline-date">2022 — Present</p>
+                        <h3>Founder &amp; Managing Principal</h3>
+                        <p class="timeline-company">Hale Capital Partners</p>
                         <ul>
-                            <li>Drive $20M+ in annual revenue through strategic enterprise accounts</li>
-                            <li>Lead cross-functional teams to deliver complex solutions to C-level executives</li>
-                            <li>Achieved 145% of quota for three consecutive years</li>
-                            <li>Expanded key accounts by average of 35% year-over-year</li>
+                            <li>Built an opportunistic platform across CRE and lower-middle-market SMB acquisitions from a standing start.</li>
+                            <li>Deployed $185M+ in transaction volume across 20+ deals with a blended 27% net IRR to date.</li>
+                            <li>Acquired 11 operating businesses and 1,400+ residential and commercial units.</li>
                         </ul>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3>Enterprise Account Executive</h3>
-                        <p class="timeline-company">Leading SaaS Platform Provider</p>
-                        <p class="timeline-date">2017 - 2020</p>
+                        <p class="timeline-date">2019 — 2022</p>
+                        <h3>Principal, Acquisitions</h3>
+                        <p class="timeline-company">Regional Value-Add Real Estate Fund</p>
                         <ul>
-                            <li>Managed portfolio of 25+ enterprise accounts valued at $15M ARR</li>
-                            <li>Consistently ranked in top 5% of global sales organization</li>
-                            <li>Pioneered new vertical expansion strategy resulting in 40% growth</li>
-                            <li>Mentored junior account executives and contributed to sales enablement</li>
+                            <li>Sourced and closed $90M of value-add multifamily and retail, much of it off-market.</li>
+                            <li>Led the repositioning of a distressed 210-unit portfolio, doubling NOI in 30 months.</li>
+                            <li>Structured two note purchases that were foreclosed and turned for a 3.1x equity multiple.</li>
                         </ul>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3>Sales Manager</h3>
-                        <p class="timeline-company">B2B Solutions Provider</p>
-                        <p class="timeline-date">2014 - 2017</p>
+                        <p class="timeline-date">2016 — 2019</p>
+                        <h3>Analyst → Associate</h3>
+                        <p class="timeline-company">Real Estate Private Equity</p>
                         <ul>
-                            <li>Built and led team of 8 sales professionals exceeding team quota by 120%</li>
-                            <li>Developed sales methodology adopted company-wide</li>
-                            <li>Closed largest deal in company history at $3.5M</li>
-                            <li>Implemented CRM best practices improving pipeline visibility by 60%</li>
+                            <li>Underwrote $1B+ of opportunistic and distressed CRE across every major asset class.</li>
+                            <li>Cut my teeth on the deals nobody wanted — and learned the difference between cheap and mispriced.</li>
+                            <li>Ranked top of analyst class; promoted a year ahead of schedule.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-date">The Start</p>
+                        <h3>First Deal at 23</h3>
+                        <p class="timeline-company">A Duplex, a HELOC, and a Lot of Nerve</p>
+                        <ul>
+                            <li>Bought a run-down duplex with borrowed money, did half the work myself, refinanced my capital back out.</li>
+                            <li>That BRRRR became four doors, then twenty. The strategy scaled; the discipline stayed the same.</li>
                         </ul>
                     </div>
                 </div>
@@ -828,73 +1194,131 @@
         </div>
     </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements">
+    <!-- Deals Section -->
+    <section id="deals" class="deals">
         <div class="container">
-            <h2 class="section-title">Key Achievements</h2>
-            <div class="achievements-grid">
-                <div class="achievement-card">
-                    <div class="achievement-icon">🏆</div>
-                    <h3>President's Club</h3>
-                    <p>5-time recipient for top sales performance</p>
-                </div>
-                <div class="achievement-card">
-                    <div class="achievement-icon">💼</div>
-                    <h3>Deal of the Year</h3>
-                    <p>Closed $8M multi-year enterprise agreement</p>
-                </div>
-                <div class="achievement-card">
-                    <div class="achievement-icon">📈</div>
-                    <h3>Revenue Growth</h3>
-                    <p>Average 140% quota attainment over career</p>
-                </div>
-                <div class="achievement-card">
-                    <div class="achievement-icon">🤝</div>
-                    <h3>Client Satisfaction</h3>
-                    <p>95%+ retention rate across all accounts</p>
-                </div>
-                <div class="achievement-card">
-                    <div class="achievement-icon">⭐</div>
-                    <h3>Leadership Award</h3>
-                    <p>Recognized for mentoring excellence</p>
-                </div>
-                <div class="achievement-card">
-                    <div class="achievement-icon">🎯</div>
-                    <h3>Strategic Impact</h3>
-                    <p>Developed methodology increasing win rate by 35%</p>
-                </div>
+            <div class="section-head">
+                <span class="section-kicker">04 — Selected Deals</span>
+                <h2 class="section-title">The scoreboard.</h2>
+                <p class="section-sub">A sample of closed transactions. Representative of strategy, not a solicitation.</p>
+            </div>
+            <div class="deals-grid">
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">Distressed Office</span>
+                        <span class="deal-return">3.4x</span>
+                    </div>
+                    <h3>The Meridian Tower</h3>
+                    <p>Bought a half-empty Class-B office note at $61/sf — a fraction of replacement cost. Foreclosed, re-tenanted two floors, and converted three to residential. Sold stabilized 28 months later.</p>
+                    <div class="deal-meta">
+                        <span>$24M Deal</span>
+                        <span>28-Month Hold</span>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">SMB Acquisition</span>
+                        <span class="deal-return">4.1x</span>
+                    </div>
+                    <h3>Regional HVAC Platform</h3>
+                    <p>Acquired a family-owned commercial HVAC business from a retiring founder at 3.8x EBITDA. Added a service CRM, second location, and two bolt-ons. Cash flow tripled in three years.</p>
+                    <div class="deal-meta">
+                        <span>$9M Platform</span>
+                        <span>Hold &amp; Build</span>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">Value-Add Retail</span>
+                        <span class="deal-return">2.6x</span>
+                    </div>
+                    <h3>Crossroads Center</h3>
+                    <p>Grocery-anchored strip center, 40% vacant, seller mid-divorce and needed certainty. Closed in 19 days, all cash. Re-leased to national credit tenants and refinanced our equity out.</p>
+                    <div class="deal-meta">
+                        <span>$17M Deal</span>
+                        <span>Full Equity Return Yr 2</span>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">Sale-Leaseback</span>
+                        <span class="deal-return">21% IRR</span>
+                    </div>
+                    <h3>Industrial OpCo / PropCo</h3>
+                    <p>Bought a manufacturer and its real estate together, split the two, and sold the building back to the operating company on a long-term lease. Recovered most of the purchase price on day one.</p>
+                    <div class="deal-meta">
+                        <span>$31M Combined</span>
+                        <span>Structured Close</span>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">Adaptive Reuse</span>
+                        <span class="deal-return">3.0x</span>
+                    </div>
+                    <h3>The Foundry Lofts</h3>
+                    <p>Vacant warehouse in a path-of-growth submarket, bought below land value. Converted to 88 residential lofts plus ground-floor retail. Leased up 40% ahead of pro forma.</p>
+                    <div class="deal-meta">
+                        <span>$22M Project</span>
+                        <span>Ground-Up Conversion</span>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-head">
+                        <span class="deal-type">Note Purchase</span>
+                        <span class="deal-return">2.9x</span>
+                    </div>
+                    <h3>Sunbelt Multifamily Note</h3>
+                    <p>Acquired a non-performing mortgage on a 210-unit complex at 63 cents on the dollar. Negotiated a deed-in-lieu, renovated in phases, and doubled NOI before selling to an institution.</p>
+                    <div class="deal-meta">
+                        <span>$28M UPB</span>
+                        <span>210 Units</span>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
+    <!-- Principles Section -->
+    <section id="principles" class="principles">
         <div class="container">
-            <h2 class="section-title">How I Can Help</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>Enterprise Sales Strategy</h3>
-                    <p>Develop and execute comprehensive sales strategies for complex B2B environments, including market analysis, competitive positioning, and go-to-market planning.</p>
+            <div class="section-head">
+                <span class="section-kicker">05 — Operating Principles</span>
+                <h2 class="section-title">How I think about risk.</h2>
+            </div>
+            <blockquote class="pull-quote">
+                &ldquo;If everyone is going left, look right. The best deals are the ones you have to explain twice.&rdquo;
+            </blockquote>
+            <div class="principles-grid">
+                <div class="principle">
+                    <span class="principle-icon">🎯</span>
+                    <h4>Basis Over Everything</h4>
+                    <p>You make your money when you buy. I'd rather own a good asset at a great price than a great asset at a fair one.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Account Growth & Expansion</h3>
-                    <p>Identify and capitalize on expansion opportunities within existing accounts through strategic relationship building and value-based selling.</p>
+                <div class="principle">
+                    <span class="principle-icon">⚡</span>
+                    <h4>Certainty Is a Currency</h4>
+                    <p>Sellers in distress don't want the highest bid — they want the one that closes. Speed and certainty win deals price alone can't.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Sales Team Development</h3>
-                    <p>Coach and mentor sales professionals to elevate their skills in consultative selling, negotiation, and strategic account management.</p>
+                <div class="principle">
+                    <span class="principle-icon">🧱</span>
+                    <h4>Own the Hard Part</h4>
+                    <p>Vacancy, deferred maintenance, a tired operator — those aren't risks to avoid, they're the reason the asset is cheap. I get paid to fix them.</p>
                 </div>
-                <div class="service-card">
-                    <h3>C-Level Relationship Building</h3>
-                    <p>Establish and nurture executive-level relationships that drive strategic partnerships and long-term business value.</p>
+                <div class="principle">
+                    <span class="principle-icon">📉</span>
+                    <h4>Respect the Cycle</h4>
+                    <p>Debt kills more real estate fortunes than vacancy ever will. I keep leverage conservative and liquidity high so the next downturn is a buying opportunity, not an obituary.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Complex Deal Structuring</h3>
-                    <p>Navigate intricate negotiations and structure win-win agreements that satisfy stakeholder requirements while maximizing revenue potential.</p>
+                <div class="principle">
+                    <span class="principle-icon">🤝</span>
+                    <h4>Reputation Compounds</h4>
+                    <p>Every broker, lender, and seller I close cleanly with sends the next deal. My best pipeline is a reputation for doing exactly what I said I'd do.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Sales Process Optimization</h3>
-                    <p>Streamline sales operations, improve pipeline management, and implement best practices that drive predictable revenue growth.</p>
+                <div class="principle">
+                    <span class="principle-icon">⏳</span>
+                    <h4>Patient, Then Aggressive</h4>
+                    <p>Most of the year I say no. When the right dislocation shows up, I move faster and bigger than anyone at the table.</p>
                 </div>
             </div>
         </div>
@@ -903,41 +1327,61 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="contact-intro">Interested in discussing how I can help drive your sales organization's success? I'd love to hear from you.</p>
+            <div class="section-head">
+                <span class="section-kicker">06 — Get in Touch</span>
+                <h2 class="section-title">Have a deal? Let's talk.</h2>
+                <p class="section-sub">I look at everything. Off-market distressed real estate, retiring business owners, brokers with a hard-to-place listing, or LPs who want to invest alongside. If it's mispriced, I want to hear about it.</p>
+            </div>
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <h3>Email</h3>
-                        <p><a href="mailto:contact@salesexecutive.com">contact@salesexecutive.com</a></p>
+                        <span class="contact-label">What I Look For</span>
+                        <p>CRE $5M–$50M · Businesses $1M–$25M EBITDA · Distress, value-add &amp; succession situations</p>
                     </div>
                     <div class="contact-item">
-                        <h3>LinkedIn</h3>
-                        <p><a href="https://linkedin.com/in/salesexecutive" target="_blank">linkedin.com/in/salesexecutive</a></p>
+                        <span class="contact-label">Email</span>
+                        <p><a href="mailto:deals@halecapital.com">deals@halecapital.com</a></p>
                     </div>
                     <div class="contact-item">
-                        <h3>Location</h3>
-                        <p>San Francisco Bay Area, CA</p>
+                        <span class="contact-label">Direct</span>
+                        <p><a href="tel:+13125550142">+1 (312) 555-0142</a></p>
                     </div>
                     <div class="contact-item">
-                        <h3>Availability</h3>
-                        <p>Open to new opportunities and consulting engagements</p>
+                        <span class="contact-label">Based In</span>
+                        <p>Chicago · Investing Nationwide</p>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Connect</span>
+                        <p><a href="https://linkedin.com/in/marcushale" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://x.com/marcushale" target="_blank" rel="noopener">X / Twitter</a></p>
                     </div>
                 </div>
                 <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+                        </div>
                     </div>
                     <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label for="dealtype">Deal Type</label>
+                        <select id="dealtype" name="dealtype">
+                            <option value="cre">Commercial Real Estate</option>
+                            <option value="smb">Small Business Acquisition</option>
+                            <option value="special">Special Situation</option>
+                            <option value="lp">LP / Co-Investment</option>
+                            <option value="other">Other</option>
+                        </select>
                     </div>
                     <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <label for="message">The Situation</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about the asset, the seller's motivation, and why it's mispriced." required></textarea>
                     </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="submit" class="btn btn-primary btn-block">Send the Deal</button>
+                    <p class="form-note">Everything is treated as confidential. I respond to real deals within 24 hours.</p>
                 </form>
             </div>
         </div>
@@ -945,80 +1389,171 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Enterprise Sales Executive. All rights reserved.</p>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/salesexecutive" target="_blank">LinkedIn</a>
-                <a href="https://twitter.com/salesexecutive" target="_blank">Twitter</a>
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="nav-brand">MARCUS&nbsp;HALE<span class="brand-dot">.</span></span>
+                <p>Opportunistic capital for real estate &amp; small business.</p>
             </div>
+            <div class="footer-links">
+                <a href="#thesis">Thesis</a>
+                <a href="#verticals">What I Buy</a>
+                <a href="#deals">Deals</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year">2026</span> Hale Capital Partners. All rights reserved.</p>
+            <p class="footer-disclaimer">This site is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any security. Past performance is not indicative of future results.</p>
         </div>
     </footer>
 
     <script>
-        // Mobile Navigation Toggle
-        const hamburger = document.querySelector('.hamburger');
-        const navMenu = document.querySelector('.nav-menu');
-        const navLinks = document.querySelectorAll('.nav-link');
+/* ============================================
+   Marcus Hale — site interactions
+   ============================================ */
 
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            navMenu.classList.toggle('active');
-        });
+// ---- Mobile nav toggle ----
+const hamburger = document.querySelector('.hamburger');
+const navMenu = document.querySelector('.nav-menu');
+const navLinks = document.querySelectorAll('.nav-link');
 
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-            });
-        });
+function toggleMenu() {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+    document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+}
 
-        // Navbar scroll effect
-        const navbar = document.querySelector('.navbar');
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 100) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
+hamburger.addEventListener('click', toggleMenu);
+hamburger.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleMenu(); }
+});
 
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    const navbarHeight = navbar.offsetHeight;
-                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
-                    window.scrollTo({
-                        top: targetPosition,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+});
 
-        // Contact Form Handler
-        const contactForm = document.getElementById('contactForm');
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const successMessage = document.createElement('div');
-            successMessage.textContent = 'Thank you for your message! I will get back to you soon.';
-            successMessage.style.cssText = `
-                background-color: #10b981;
-                color: white;
-                padding: 1rem 2rem;
-                border-radius: 8px;
-                margin-top: 1rem;
-                text-align: center;
-            `;
-            contactForm.appendChild(successMessage);
-            contactForm.reset();
-            setTimeout(() => {
-                successMessage.style.opacity = '0';
-                setTimeout(() => successMessage.remove(), 500);
-            }, 5000);
-        });
+// ---- Navbar background on scroll ----
+const navbar = document.querySelector('.navbar');
+window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ---- Smooth-scroll with navbar offset ----
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        const target = document.querySelector(href);
+        if (!target) return;
+        e.preventDefault();
+        const offset = navbar.offsetHeight;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+    });
+});
+
+// ---- Scroll reveal ----
+const revealTargets = document.querySelectorAll(
+    '.section-head, .thesis-content, .pillar, .vertical-card, .timeline-item, ' +
+    '.deal-card, .pull-quote, .principle, .contact-info, .contact-form'
+);
+
+revealTargets.forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = `${(i % 3) * 80}ms`;
+});
+
+const revealObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+revealTargets.forEach(el => revealObserver.observe(el));
+
+// ---- Count-up stats ----
+function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+function animateCount(el) {
+    const target = parseFloat(el.dataset.count);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const duration = 1600;
+    const start = performance.now();
+
+    function frame(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const value = Math.floor(easeOutCubic(progress) * target);
+        el.textContent = prefix + value.toLocaleString('en-US') + suffix;
+        if (progress < 1) {
+            requestAnimationFrame(frame);
+        } else {
+            el.textContent = prefix + target.toLocaleString('en-US') + suffix;
+        }
+    }
+    requestAnimationFrame(frame);
+}
+
+const statObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            animateCount(entry.target);
+            obs.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.6 });
+
+document.querySelectorAll('.stat h3[data-count]').forEach(el => statObserver.observe(el));
+
+// ---- Active nav link on scroll ----
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+    const pos = window.scrollY + navbar.offsetHeight + 40;
+    sections.forEach(section => {
+        const top = section.offsetTop;
+        const bottom = top + section.offsetHeight;
+        const link = document.querySelector(`.nav-link[href="#${section.id}"]`);
+        if (!link) return;
+        if (pos >= top && pos < bottom) {
+            navLinks.forEach(l => l.style.color = '');
+            if (!link.classList.contains('nav-link-cta')) link.style.color = 'var(--ink)';
+        }
+    });
+});
+
+// ---- Contact form ----
+const contactForm = document.getElementById('contactForm');
+contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const existing = contactForm.querySelector('.form-success');
+    if (existing) existing.remove();
+
+    const msg = document.createElement('div');
+    msg.className = 'form-success';
+    msg.textContent = 'Got it. If it’s a real deal, you’ll hear back within 24 hours.';
+    contactForm.appendChild(msg);
+    contactForm.querySelectorAll('input, textarea, select').forEach(f => {
+        if (f.tagName !== 'SELECT') f.value = '';
+    });
+
+    setTimeout(() => {
+        msg.style.transition = 'opacity 0.5s ease';
+        msg.style.opacity = '0';
+        setTimeout(() => msg.remove(), 500);
+    }, 6000);
+});
+
+// ---- Current year ----
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
     </script>
 </body>
 </html>
